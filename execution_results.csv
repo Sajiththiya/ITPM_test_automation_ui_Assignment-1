@@ -1,0 +1,4 @@
+file_type,file_path,preview_detected,status,screenshot
+PNG,C:\Users\User\Downloads\test_automation_ui\test_automation_ui\sample.png,False,FAIL,C:\Users\User\Downloads\test_automation_ui\test_automation_ui\results\preview_error.png
+PNG,C:\Users\User\Downloads\test_automation_ui\test_automation_ui\sample.png,True,PASS,C:\Users\User\Downloads\test_automation_ui\test_automation_ui\results\preview_pass.png
+PNG,C:\Users\User\Downloads\IT23343870\test_automation_ui\IT23343870_sample.png,True,PASS,C:\Users\User\Downloads\IT23343870\test_automation_ui\results\preview_pass.png
